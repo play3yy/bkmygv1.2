@@ -29,10 +29,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.4.0.8",
-      "file_name": "downloads/PokeRogue_1.4.0.9_release_handheld.rpk",
-      "versionCode": 310,
+      "version": "1.4.1.99",
+      "file_name": "downloads/PokeRogue_1.4.1.99_图集CRC校验.rpk",
+      "versionCode": 411,
       "updatelogs": [
+        {
+          "version": "1.4.1.99",
+          "content": "修复已知bug\n优化游戏体验\n将解决安装重启的问题，并增加同步器"
+        },
         {
           "version": "1.4.0.8",
           "content": "1.优化UI流畅\n2.增加精灵球使用动画\n3.增加震动反馈"
@@ -40,10 +44,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.4.0.8",
-      "file_name": "downloads/PokeRogue_1.4.0.9_release_handheld.rpk",
-      "versionCode": 310,
+      "version": "1.4.1.99",
+      "file_name": "downloads/PokeRogue_1.4.1.99_图集CRC校验.rpk",
+      "versionCode": 411,
       "updatelogs": [
+        {
+          "version": "1.4.1.99",
+          "content": "修复已知bug\n优化游戏体验\n将解决安装重启的问题，并增加同步器"
+        },
         {
           "version": "1.4.0.8",
           "content": "1.优化UI流畅\n2.增加精灵球使用动画\n3.增加震动反馈"
@@ -51,5 +59,14 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "plugin",
+          "id": "宝可梦肉鸽同步器"
+        }
+      ]
+    }
+  }
 }
