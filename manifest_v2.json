@@ -29,10 +29,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.4.1.128",
-      "file_name": "downloads/PokeRogue_9Pro_1.4.1.128 (1).rpk",
-      "versionCode": 440,
+      "version": "1.4.2.32",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.2.32.rpk",
+      "versionCode": 452,
       "updatelogs": [
+        {
+          "version": "1.4.2.32",
+          "content": "宝可梦肉鸽1.4.2.32更新日志\n1.修复小茂145 195层精灵血量异常\n2.增加特殊形态背面图\n3.大幅增加mega进化石概率\n4.优化战斗奖励:整十波固定奖励与波次权重\n5.优化选择宝可梦页面更新更多宝可梦图片\n6.增加局外个体值增长系统\n7.修复已知bug"
+        },
         {
           "version": "1.4.1.128",
           "content": "宝可梦肉鸽更新内容\n1、补充宝可梦特殊形态图片\n2、修复经验道具不生效问题\n3、增强训练师和精灵AI\n4、修复道馆与最终boss消失bug\n5、增加冬日活动\n6、同步器增加玩家排行榜，与备份存档"
@@ -48,10 +52,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.4.1.128",
-      "file_name": "downloads/PokeRogue_9Pro_1.4.1.128 (1).rpk",
-      "versionCode": 440,
+      "version": "1.4.2.32",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.2.32.rpk",
+      "versionCode": 452,
       "updatelogs": [
+        {
+          "version": "1.4.2.32",
+          "content": "宝可梦肉鸽1.4.2.32更新日志\n1.修复小茂145 195层精灵血量异常\n2.增加特殊形态背面图\n3.大幅增加mega进化石概率\n4.优化战斗奖励:整十波固定奖励与波次权重\n5.优化选择宝可梦页面更新更多宝可梦图片\n6.增加局外个体值增长系统\n7.修复已知bug"
+        },
         {
           "version": "1.4.1.128",
           "content": "宝可梦肉鸽更新内容\n1、补充宝可梦特殊形态图片\n2、修复经验道具不生效问题\n3、增强训练师和精灵AI\n4、修复道馆与最终boss消失bug\n5、增加冬日活动\n6、同步器增加玩家排行榜，与备份存档1"
