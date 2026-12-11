@@ -6,13 +6,15 @@
     "description": "《宝可梦肉鸽》手环版把一局完整的肉鸽冒险装进了手腕。\n\n每一局都会生成不同的路线与遭遇：穿过草地、洞窟和水域，遇见野生宝可梦、训练家、道馆馆主和首领。战斗、捕捉、换宠、选招、拿奖励，全部为小屏重新排布，不需要掏手机。\n\n从初始伙伴开始，一路收集图鉴、孵蛋、解锁新形态，搭配招式与队伍，挑战越来越强的对手。单机离线也能玩，适合通勤、排队和睡前的碎片时间。\n\n免费发布，安装即玩。\n\n\nbug反馈加QQ群:956806812",
     "preview": [
       "media/61062.png",
-      "media/61064.png",
       "media/61068.png",
-      "media/61065.png",
-      "media/61066.png"
+      "media/63618.png",
+      "media/63619.png",
+      "media/63624.png",
+      "media/63622.png",
+      "media/63623.png"
     ],
     "icon": "media/61319.png",
-    "cover": "media/61292.jpg",
+    "cover": "media/63627.jpg",
     "author": [
       {
         "name": "play3",
@@ -29,10 +31,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.4.2.32",
-      "file_name": "downloads/PokeRogue_9Pro_1.4.2.32.rpk",
-      "versionCode": 452,
+      "version": "1.4.2.87",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.2.87_内置图集版 (1).rpk",
+      "versionCode": 515,
       "updatelogs": [
+        {
+          "version": "1.4.2.87",
+          "content": "增加蓝牙联机功能"
+        },
         {
           "version": "1.4.2.32",
           "content": "宝可梦肉鸽1.4.2.32更新日志\n1.修复小茂145 195层精灵血量异常\n2.增加特殊形态背面图\n3.大幅增加mega进化石概率\n4.优化战斗奖励:整十波固定奖励与波次权重\n5.优化选择宝可梦页面更新更多宝可梦图片\n6.增加局外个体值增长系统\n7.修复已知bug"
@@ -52,10 +58,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.4.2.32",
-      "file_name": "downloads/PokeRogue_9Pro_1.4.2.32.rpk",
-      "versionCode": 452,
+      "version": "1.4.2.87",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.2.87_内置图集版 (1).rpk",
+      "versionCode": 515,
       "updatelogs": [
+        {
+          "version": "1.4.2.87",
+          "content": "增加蓝牙联机功能"
+        },
         {
           "version": "1.4.2.32",
           "content": "宝可梦肉鸽1.4.2.32更新日志\n1.修复小茂145 195层精灵血量异常\n2.增加特殊形态背面图\n3.大幅增加mega进化石概率\n4.优化战斗奖励:整十波固定奖励与波次权重\n5.优化选择宝可梦页面更新更多宝可梦图片\n6.增加局外个体值增长系统\n7.修复已知bug"
@@ -81,6 +91,16 @@
         {
           "type": "plugin",
           "id": "宝可梦肉鸽同步器"
+        }
+      ],
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
         }
       ]
     }
