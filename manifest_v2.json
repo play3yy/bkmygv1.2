@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.4.2.87",
-      "file_name": "downloads/PokeRogue_9Pro_1.4.2.87_内置图集版 (1).rpk",
-      "versionCode": 515,
+      "version": "1.4.2.93",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.2.93_内置图集版 (1).rpk",
+      "versionCode": 525,
       "updatelogs": [
+        {
+          "version": "1.4.2.93",
+          "content": "大幅度优化性能"
+        },
         {
           "version": "1.4.2.87",
           "content": "增加蓝牙联机功能"
@@ -59,10 +63,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.4.2.87",
-      "file_name": "downloads/PokeRogue_9Pro_1.4.2.87_内置图集版 (1).rpk",
-      "versionCode": 515,
+      "version": "1.4.2.93",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.2.93_内置图集版 (1).rpk",
+      "versionCode": 525,
       "updatelogs": [
+        {
+          "version": "1.4.2.93",
+          "content": "大幅度优化性能"
+        },
         {
           "version": "1.4.2.87",
           "content": "增加蓝牙联机功能"
@@ -89,10 +97,6 @@
   "ext": {
     "bundledResources": {
       "recommended": [
-        {
-          "type": "plugin",
-          "id": "宝可梦肉鸽同步器"
-        },
         {
           "type": "resource",
           "id": "astrolink"
