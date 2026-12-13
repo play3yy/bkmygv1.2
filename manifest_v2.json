@@ -33,7 +33,7 @@
   "downloads": {
     "xmb9p": {
       "version": "1.4.3.2",
-      "file_name": "downloads/pro9 10.rpk",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.3.2.rpk",
       "versionCode": 534,
       "updatelogs": [
         {
@@ -68,7 +68,7 @@
     },
     "xmb10p": {
       "version": "1.4.3.2",
-      "file_name": "downloads/pro9 10.rpk",
+      "file_name": "downloads/PokeRogue_9Pro_1.4.3.2.rpk",
       "versionCode": 534,
       "updatelogs": [
         {
@@ -103,7 +103,7 @@
     },
     "xmrw5": {
       "version": "1.4.3.2",
-      "file_name": "downloads/rw5 6.rpk",
+      "file_name": "downloads/PokeRogue_Watch_1.4.3.2.rpk",
       "versionCode": 534,
       "updatelogs": [
         {
@@ -114,7 +114,7 @@
     },
     "xmrw6": {
       "version": "1.4.3.2",
-      "file_name": "downloads/rw5 6.rpk",
+      "file_name": "downloads/PokeRogue_Watch_1.4.3.2.rpk",
       "versionCode": 534,
       "updatelogs": [
         {
@@ -125,7 +125,7 @@
     },
     "xmb10": {
       "version": "1.4.3.3",
-      "file_name": "downloads/小米手环 10  11.rpk",
+      "file_name": "downloads/PokeRogue_Band_1.4.3.3.rpk",
       "versionCode": 535,
       "updatelogs": [
         {
@@ -136,7 +136,7 @@
     },
     "xmb10nfc": {
       "version": "1.4.3.3",
-      "file_name": "downloads/小米手环 10  11.rpk",
+      "file_name": "downloads/PokeRogue_Band_1.4.3.3.rpk",
       "versionCode": 535,
       "updatelogs": [
         {
@@ -147,7 +147,7 @@
     },
     "xmb11nfc": {
       "version": "1.4.3.3",
-      "file_name": "downloads/小米手环 10  11.rpk",
+      "file_name": "downloads/PokeRogue_Band_1.4.3.3.rpk",
       "versionCode": 535,
       "updatelogs": [
         {
@@ -158,7 +158,7 @@
     },
     "xmb11": {
       "version": "1.4.3.3",
-      "file_name": "downloads/小米手环 10  11.rpk",
+      "file_name": "downloads/PokeRogue_Band_1.4.3.3.rpk",
       "versionCode": 535,
       "updatelogs": [
         {
@@ -166,6 +166,11 @@
           "content": "优化UI并且适配其他设备\n已适配rw5 rw6 小米手环10 11"
         }
       ]
+    },
+    "xmb9": {
+      "version": "1.4.3.3",
+      "file_name": "downloads/PokeRogue_Band_1.4.3.3.rpk",
+      "versionCode": 535
     }
   },
   "ext": {
